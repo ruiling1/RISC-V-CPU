@@ -1,0 +1,22 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../Vivado/2025.1/Vivado/data/rsb/busdef" \
+"../../../../CPU_FINAL_VERSION.gen/sources_1/ip/sram_memory/sim/sram_memory.v" \
+
+sv xil_defaultlib  --include "../../../../../../Vivado/2025.1/Vivado/data/rsb/busdef" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/rtl/alu.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/imm_gen.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/memory_controller.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/processor_controller.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/processor_dp.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/processor_top.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/processorandmemory.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/q5/register.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/rtl/rf.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/sram_memory.sv" \
+"../../../../CPU_FINAL_VERSION.srcs/sources_1/imports/new/processormemory_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
